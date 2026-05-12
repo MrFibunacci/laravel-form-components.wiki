@@ -32,11 +32,11 @@ You'll sometimes need to disable this default bottom margin: you'll can do this 
 
 # Manage label and placeholder
 
-You can define labels on all input components (except for [Radio](../Components#checkboxes-toggle-switches-and-radios)).
+You can define labels on all input components (except for [Radio](Components#checkboxes-toggle-switches-and-radios)).
 
 If no custom label is defined, labels will take the `__('validation.attributes.<name>)` default value.
 
-Following the same behaviour, all input components that are allowing the use of a `placeholder` ([Select](../Components#select) included) will provide a default placeholder that will take the `label` value.
+Following the same behaviour, all input components that are allowing the use of a `placeholder` ([Select](Components#select) included) will provide a default placeholder that will take the `label` value.
 
 You can override this default value by setting a custom placeholder.
 
