@@ -77,7 +77,8 @@ You can define `prepend` and `append` HTML addons on input and textarea componen
     <x:form::input name="search" append="<i class="fas fa-search fa-fw"></i>"/>
 ```
 
-Note: you may use HTML directly instead of components for complex addon's management.
+> [!NOTE]
+> You may use HTML directly instead of components for complex addon's management
 
 # Bind data
 
