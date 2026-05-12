@@ -41,7 +41,7 @@ Set select components in your forms.
 
 Auto generate options by providing an associative value/label array.
 
-HTML select elements natively don't accept placeholder attributes, however the select component allows you to handle a placeholder-like option is prepended to the other ones. This placeholder will behave [as for the other components](../How-to#manage-label-and-placeholder).
+HTML select elements natively don't accept placeholder attributes, however the select component allows you to handle a placeholder-like option is prepended to the other ones. This placeholder will behave [as for the other components](How-to#manage-label-and-placeholder).
 
 By default, this select placeholder option is selected, disabled and hidden. However, you'll be able to allow it to be selected in case you need to set a `nullable` field for example. To do that, just add the `allowPlaceholderToBeSelected` attribute to your component.
 
