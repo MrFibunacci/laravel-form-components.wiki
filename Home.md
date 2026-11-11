@@ -27,3 +27,8 @@ You can publish the package views to customize them if necessary:
 ```bash
 php artisan vendor:publish --tag=form-components:views
 ```
+# Localization
+
+If no placeholder or label is set for the form field it will default to the locale key 'validation.attributes.[form field name]', so creating the corespondig files is recomended.
+
+Further details on how to handle placeholders and lable can be found [here](../How-to#manage-label-and-placeholder).
