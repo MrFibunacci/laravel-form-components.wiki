@@ -70,7 +70,7 @@ Finally, you'll also can override all other defined behaviour on components them
 
 # Set addons aka Input-Groups
 
-You can define `prepend` and `append` HTML addons on input and textarea components. This will place the "" contents in a `<span>` tag, so multiple inputs, multiple addons, button (-dropdownn) addons and segmented buttons are currently not possible.
+You can define `prepend` and `append` HTML addons on input and textarea components. This will place the "" contents in a `<span>` tag, so multiple inputs, multiple addons, button (-dropdownn) addons and segmented buttons are currently not possible. Floating-Labels are also not compatable.
 
 ```Blade
     <x:form::input name="" prepend="<i class="fas fa-code fa-fw"></i>"/>
